@@ -66,7 +66,7 @@ I'm open to **software development opportunities**, interesting projects, and co
 
 <div align="center">
 
-*“All my problems bow before my stubbornness.”*  
-— Amit Kalantri
+*"I've got all the money I'll ever need, if I die by four o'clock."*  
+— Henny Youngman
 
 </div>
